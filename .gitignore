@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+books/
+_index/
+_索引/
+out/
+.idea/
+.vscode/
+.DS_Store
